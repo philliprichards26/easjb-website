@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T23:13:59.599065+00:00",
+    "generated_at": "2026-12-06T03:57:51.502320+00:00",
     "club_nom": "ENT. ARTHES ST JUERY BB",
     "club_id": "12493",
     "source": "ffbb-api-client-v2"
@@ -48,10 +48,10 @@
       "competition": "Départementale féminine U13",
       "equipe_dom": "IE - CTC BCA/USCG - BC ARTHEZIEN",
       "equipe_ext": "HENDAYE Basket Ball - 1",
-      "score_dom": null,
-      "score_ext": null,
+      "score_dom": 39,
+      "score_ext": 57,
       "salle": "SALLE DES SPORTS ARTHEZ",
-      "joue": false,
+      "joue": true,
       "is_home": false
     },
     {
@@ -68,11 +68,11 @@
     }
   ],
   "prochain_match": {
-    "id": "200000014924002",
-    "date": "2026-12-05T15:00:00",
-    "competition": "Départementale féminine U13",
+    "id": "200000014924331",
+    "date": "2026-12-12T15:00:00",
+    "competition": "Départementale féminine U11 - Division 2",
     "equipe_dom": "IE - CTC BCA/USCG - BC ARTHEZIEN",
-    "equipe_ext": "HENDAYE Basket Ball - 1",
+    "equipe_ext": "US ST PALAIS AMIKUZE",
     "score_dom": null,
     "score_ext": null,
     "salle": "SALLE DES SPORTS ARTHEZ",
@@ -80,13 +80,13 @@
     "is_home": false
   },
   "dernier_resultat": {
-    "id": "200000014923825",
-    "date": "2026-11-28T16:30:00",
-    "competition": "Départementale féminine U18 - Division 2",
+    "id": "200000014924002",
+    "date": "2026-12-05T15:00:00",
+    "competition": "Départementale féminine U13",
     "equipe_dom": "IE - CTC BCA/USCG - BC ARTHEZIEN",
-    "equipe_ext": "ASE ASCAIN",
-    "score_dom": 61,
-    "score_ext": 48,
+    "equipe_ext": "HENDAYE Basket Ball - 1",
+    "score_dom": 39,
+    "score_ext": 57,
     "salle": "SALLE DES SPORTS ARTHEZ",
     "joue": true,
     "is_home": false
@@ -94,7 +94,7 @@
   "lives": [],
   "stats": {
     "total": 5,
-    "joues": 3,
-    "a_venir": 2
+    "joues": 4,
+    "a_venir": 1
   }
 }
