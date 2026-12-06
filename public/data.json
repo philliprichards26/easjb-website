@@ -1,47 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T13:24:37.298447+00:00",
+    "generated_at": "2026-12-06T21:50:10.615074+00:00",
     "club_nom": "ENT. ARTHES ST JUERY BB",
     "club_id": "12493",
     "source": "ffbb-api-client-v2"
   },
   "rencontres": [
-    {
-      "id": "200000014924314",
-      "date": "2026-11-28T12:45:00",
-      "competition": "Départementale féminine U11 - Division 2",
-      "equipe_dom": "IE - CTC BCA/USCG - BC ARTHEZIEN",
-      "equipe_ext": "EST BEARN BASKET AMI",
-      "score_dom": 28,
-      "score_ext": 44,
-      "salle": "SALLE DES SPORTS ARTHEZ",
-      "joue": true,
-      "is_home": false
-    },
-    {
-      "id": "200000014923955",
-      "date": "2026-11-28T14:30:00",
-      "competition": "Départementale féminine U15 - Division 2",
-      "equipe_dom": "IE - CTC BCA/USCG - BC ARTHEZIEN",
-      "equipe_ext": "FR SAMES",
-      "score_dom": 73,
-      "score_ext": 58,
-      "salle": "SALLE DES SPORTS ARTHEZ",
-      "joue": true,
-      "is_home": false
-    },
-    {
-      "id": "200000014923825",
-      "date": "2026-11-28T16:30:00",
-      "competition": "Départementale féminine U18 - Division 2",
-      "equipe_dom": "IE - CTC BCA/USCG - BC ARTHEZIEN",
-      "equipe_ext": "ASE ASCAIN",
-      "score_dom": 61,
-      "score_ext": 48,
-      "salle": "SALLE DES SPORTS ARTHEZ",
-      "joue": true,
-      "is_home": false
-    },
     {
       "id": "200000014924002",
       "date": "2026-12-05T15:00:00",
@@ -93,8 +57,8 @@
   },
   "lives": [],
   "stats": {
-    "total": 5,
-    "joues": 4,
+    "total": 2,
+    "joues": 1,
     "a_venir": 1
   }
 }
